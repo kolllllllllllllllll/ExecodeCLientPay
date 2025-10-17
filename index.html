@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>ExecodeClient — Лёгкий и мощный клиент для Minecraft</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container">
+      <div class="brand">ExecodeClient</div>
+      <nav class="nav">
+        <a href="#features">Функции</a>
+        <a href="#pricing">Тарифы</a>
+        <a href="#faq">FAQ</a>
+        <a href="#" id="btn-login">Войти</a>
+        <a href="#" class="btn" id="btn-register">Регистрация</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-left">
+          <h1>ExecodeClient</h1>
+          <p class="lead">Лёгкий и мощный клиент для Minecraft — стабильность, приватные функции и высокая производительность.</p>
+          <div class="hero-cta">
+            <a class="btn large" href="https://www.liqpay.ua/" target="_blank">Купить (LiqPay)</a>
+            <a class="btn outline" id="btn-download" href="#">Скачать</a>
+          </div>
+          <ul class="meta-list">
+            <li>✅ Совместимость с последними версиями</li>
+            <li>🔒 HWID-менеджмент</li>
+            <li>⚡ Минимальное потребление ресурсов</li>
+          </ul>
+        </div>
+        <div class="hero-right">
+          <div class="mockup">
+            <img src="assets/mockup.png" alt="Execode mockup">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="section container">
+      <h2>Функции</h2>
+      <div class="features-grid">
+        <div class="feature">
+          <h3>Оптимизация FPS</h3>
+          <p>Улучшение производительности без потери стабильности.</p>
+        </div>
+        <div class="feature">
+          <h3>Приватные модули</h3>
+          <p>Уникальные модули, недоступные в публичных сборках.</p>
+        </div>
+        <div class="feature">
+          <h3>Авто-апдейты</h3>
+          <p>Обновления через встроенный менеджер.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="pricing" class="section container">
+      <h2>Тарифы</h2>
+      <div class="pricing-grid">
+        <div class="price-card">
+          <div class="tag">Месяц</div>
+          <h3>Тестовый</h3>
+          <div class="price">5$</div>
+          <ul>
+            <li>Доступ к основным функциям</li>
+            <li>Поддержка — Telegram</li>
+          </ul>
+          <a class="btn" href="https://www.liqpay.ua/" target="_blank">Купить</a>
+        </div>
+        <div class="price-card featured">
+          <div class="tag">Навсегда</div>
+          <h3>Стандарт</h3>
+          <div class="price">25$</div>
+          <ul>
+            <li>Все функции</li>
+            <li>Приоритетная поддержка</li>
+            <li>Обновления</li>
+          </ul>
+          <a class="btn" href="https://www.liqpay.ua/" target="_blank">Купить</a>
+        </div>
+        <div class="price-card">
+          <div class="tag">VIP</div>
+          <h3>Премиум</h3>
+          <div class="price">60$</div>
+          <ul>
+            <li>Премиум-фичи</li>
+            <li>Персональная настройка</li>
+          </ul>
+          <a class="btn" href="https://www.liqpay.ua/" target="_blank">Купить</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="section container">
+      <h2>FAQ</h2>
+      <div class="faq-grid">
+        <details>
+          <summary>Как пройти регистрацию?</summary>
+          <p>Нажмите «Регистрация» в верхнем правом углу, введите логин, email и пароль — данные сохраняются в браузере.</p>
+        </details>
+        <details>
+          <summary>Как получить доступ к скачиванию?</summary>
+          <p>После оплаты вы получите ссылку; также можно скачать демо по кнопке «Скачать».</p>
+        </details>
+        <details>
+          <summary>Есть ли поддержка?</summary>
+          <p>Да — поддержка через Telegram (ссылка в футере).</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="section container">
+      <h2>Отзывы</h2>
+      <div class="reviews-grid">
+        <div class="review">"Работает стабильно, рекомендую" — user123</div>
+        <div class="review">"Понравилось, быстрый клиент" — gamer</div>
+        <div class="review">"Поддержка помогла с установкой" — alex</div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h4>ExecodeClient</h4>
+        <p>Лёгкий и мощный клиент для Minecraft.</p>
+      </div>
+      <div>
+        <h4>Ссылки</h4>
+        <a href="#pricing">Тарифы</a><br>
+        <a href="#faq">FAQ</a>
+      </div>
+      <div>
+        <h4>Контакты</h4>
+        <p>Telegram: <a href="https://t.me/" target="_blank">@support</a></p>
+        <p>Email: support@execode.local</p>
+      </div>
+    </div>
+    <div class="copyright">© ExecodeClient 2025</div>
+  </footer>
+
+  <!-- modal auth -->
+  <div class="modal" id="modal-auth" aria-hidden="true">
+    <div class="modal-panel">
+      <button class="modal-close" id="modal-close">&times;</button>
+      <div id="auth-forms">
+        <!-- forms injected by JS -->
+      </div>
+    </div>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
